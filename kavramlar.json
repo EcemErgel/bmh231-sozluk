@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcıyla sunucunun birbirini anlamasını sağlayan konuşma kurallarıdır. Tarayıcı GET veya POST gibi bir yöntemle istek atar, sunucu da durum kodu ve içerikle yanıt döner.",
+    "ornek": "Bir siteye girdiğimde sayfa verilerini almak için atılan GET isteği."
+  },
+  {
+    "id": 2,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını IP adreslerine çeviren, internetin telefon rehberi gibi çalışan sistemdir. Biz bozok.edu.tr gibi isimleri hatırlarken bilgisayarlar 194.27.210.19 gibi IP adresleriyle haberleşir ve bu dönüşüm sayfa yüklenmeden önce gerçekleşir.",
+    "ornek": "Tarayıcıya wikipedia.org yazdığımda arka planda bu ismin sayısal IP adresine çözümlenmesi."
+  },
+  {
+    "id": 3,
+    "terim": "Durum kodu",
+    "ingilizce": "Status code",
+    "hafta": 3,
+    "tanim": "Sunucunun isteğe nasıl yanıt verdiğini gösteren üç haneli sayıdır. 2xx başarılı, 3xx yönlendirme, 4xx istemci kaynaklı hata (404 bulunamadı), 5xx ise sunucu hatası anlamına gelir.",
+    "ornek": "Olmayan bir sayfa adresine gidildiğinde sunucunun 404 yanıtı döndürmesi."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişikliklerin geçmişini tutup gerektiğinde eski sürümlere dönmemi sağlayan araçtır. Bilgisayarda yerel olarak çalışır ve Git depolarını internette barındıran GitHub'dan farklı bir şeydir.",
+    "ornek": "Kodda yaptığım hatalı bir değişikliğin ardından önceki sağlam sürüme geri dönmek."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Yapılan değişiklikleri bir açıklamayla birlikte depoya kalıcı olarak kaydetme işlemidir. Her commit'in tarihi, yazarı ve neyin değiştiğini anlatan mesajı bulunur.",
+    "ornek": "Giriş formundaki tasarımı bitirince 'login formu eklendi' mesajıyla kaydı almak."
+  },
+  {
+    "id": 6,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin dosyalarını ve tüm commit geçmişini bir arada tutan alandır. Bilgisayarda yerel ya da GitHub gibi platformlarda uzak depo olarak bulunabilir.",
+    "ornek": "Tüm kaynak kodların ve sürüm geçmişinin toplandığı proje klasörü."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic tag",
+    "hafta": 5,
+    "tanim": "HTML içeriğinin sayfadaki rolünü ve anlamını açıkça belirten etiketlerdir. <div> tek başına bir anlam taşımazken <header>, <nav>, <main>, <footer> ve <article> yapıyı netleştirir ve ekran okuyucularla arama motorlarına yardımcı olur.",
+    "ornek": "Bir blog yazısını <article> etiketi içine almak."
+  },
+  {
+    "id": 8,
+    "terim": "CSS seçici",
+    "ingilizce": "CSS selector",
+    "hafta": 5,
+    "tanim": "Yazdığım stil kurallarının sayfadaki hangi HTML elemanlarına uygulanacağını belirleyen ifadedir. p tüm paragrafları, .kart ilgili class'a sahip öğeleri, #baslik ise o id'ye sahip elemanı hedefler.",
+    "ornek": "Sadece .uyari sınıfına sahip kutuların yazı rengini kırmızı yapmak."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML'i okuyup oluşturduğu, sayfadaki elemanların iç içe nesneler hâlindeki canlı ağaç yapısıdır. JavaScript bu ağaç üzerinden sayfa içeriğini okuyup güncelleyebilir.",
+    "ornek": "JavaScript ile sayfadaki bir başlığın metnini sayfa yenilenmeden değiştirmek."
+  },
+  {
+    "id": 10,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Sayfada kullanıcının veya tarayıcının tetiklediği tıklama, tuş basma, form gönderme ya da kaydırma gibi eylemlerdir. addEventListener ile belirli bir olay gerçekleştiğinde hangi kodun çalışacağını tanımlayabiliriz.",
+    "ornek": "'Gönder' butonuna tıklandığında formun kontrol edilmesi."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi okunaklı ve taşınabilir bir metin biçiminde saklama ve aktarma standardıdır. { 'anahtar': değer } nesneleri ve [ ] dizileriyle kurulur; anahtarlar çift tırnak içinde yazılır ve son elemandan sonra virgül konulmaz.",
+    "ornek": "Bir kullanıcının adı, yaşı ve rollerini taşıyan { 'ad': 'Ecem', 'roller': ['ogrenci'] } yapısı."
+  },
+  {
+    "id": 12,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "İki yazılımın birbirine veri göndermesi veya veri alması için tanımlanmış kurallar ve kapılardır. Web'de çoğu zaman bir adrese istek atılır ve yanıt genelde JSON formatında döner.",
+    "ornek": "Bir hava durumu uygulamasının güncel sıcaklığı çekmek için hava servisine istek atması."
+  },
+  {
+    "id": 13,
+    "terim": "Asenkron programlama",
+    "ingilizce": "Asynchronous programming",
+    "hafta": 7,
+    "tanim": "Sunucudan veri çekme gibi zaman alan bir iş sürerken sayfanın donmamasını ve arka planda başka işlerin devam etmesini sağlayan yaklaşımdır. İşlem tamamlandığında sonuç Promise veya async/await yapılarıyla işlenir.",
+    "ornek": "Uzak bir sunucudan büyük bir liste inerken kullanıcının sayfadaki menüyü açmaya devam edebilmesi."
+  },
+  {
+    "id": 14,
+    "terim": "Frontend framework",
+    "ingilizce": "Frontend framework",
+    "hafta": 9,
+    "tanim": "Arayüz geliştirmeyi hızlandıran, uygulamayı parçalara bölen ve veri değiştiğinde ekranı otomatik güncelleyen hazır çatıdır. React, Vue ve Angular bu alanda en bilinen örneklerdir.",
+    "ornek": "Sepete ürün eklendiğinde sayı göstergesinin sayfayı yenilemeden kendiliğinden artması."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi HTML, CSS ve JavaScript yapısını barındıran, arayüzün bağımsız ve tekrar kullanılabilir parçasıdır. Bir kez oluşturulup projenin farklı yerlerinde yeniden kullanılabilir.",
+    "ornek": "Site genelinde hem ürün listesinde hem de arama sonuçlarında kullanılan kart yapısı."
+  }
+]
