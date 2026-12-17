@@ -68,4 +68,135 @@
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
-    "tanim": "Tarayıcının HTML'i okuyup oluşturduğu, sayfadaki elemanların iç içe nesneler hâlindeki canlı ağaç yapısıdır. JavaScript bu ağaç üzerinden sayfa içeriğini okuyup
+    "tanim": "Tarayıcının HTML'i okuyup oluşturduğu, sayfadaki elemanların iç içe nesneler hâlindeki canlı ağaç yapısıdır. JavaScript bu ağaç üzerinden sayfa içeriğini okuyup güncelleyebilir.",
+    "ornek": "JavaScript ile sayfadaki bir başlığın metnini sayfa yenilenmeden değiştirmek."
+  },
+  {
+    "id": 10,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Sayfada kullanıcının veya tarayıcının tetiklediği tıklama, tuş basma, form gönderme ya da kaydırma gibi eylemlerdir. addEventListener ile belirli bir olay gerçekleştiğinde hangi kodun çalışacağını tanımlayabiliriz.",
+    "ornek": "'Gönder' butonuna tıklandığında formun kontrol edilmesi."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi okunaklı ve taşınabilir bir metin biçiminde saklama ve aktarma standardıdır. { 'anahtar': değer } nesneleri ve [ ] dizileriyle kurulur; anahtarlar çift tırnak içinde yazılır ve son elemandan sonra virgül konulmaz.",
+    "ornek": "Bir kullanıcının adı, yaşı ve rollerini taşıyan { 'ad': 'Ecem', 'roller': ['ogrenci'] } yapısı."
+  },
+  {
+    "id": 12,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "İki yazılımın birbirine veri göndermesi veya veri alması için tanımlanmış kurallar ve kapılardır. Web'de çoğu zaman bir adrese istek atılır ve yanıt genelde JSON formatında döner.",
+    "ornek": "Bir hava durumu uygulamasının güncel sıcaklığı çekmek için hava servisine istek atması."
+  },
+  {
+    "id": 13,
+    "terim": "Asenkron programlama",
+    "ingilizce": "Asynchronous programming",
+    "hafta": 7,
+    "tanim": "Sunucudan veri çekme gibi zaman alan bir iş sürerken sayfanın donmamasını ve arka planda başka işlerin devam etmesini sağlayan yaklaşımdır. İşlem tamamlandığında sonuç Promise veya async/await yapılarıyla işlenir.",
+    "ornek": "Uzak bir sunucudan büyük bir liste inerken kullanıcının sayfadaki menüyü açmaya devam edebilmesi."
+  },
+  {
+    "id": 14,
+    "terim": "Frontend framework",
+    "ingilizce": "Frontend framework",
+    "hafta": 9,
+    "tanim": "Arayüz geliştirmeyi hızlandıran, uygulamayı parçalara bölen ve veri değiştiğinde ekranı otomatik güncelleyen hazır çatıdır. React, Vue ve Angular bu alanda en bilinen örneklerdir.",
+    "ornek": "Sepete ürün eklendiğinde sayı göstergesinin sayfayı yenilemeden kendiliğinden artması."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi HTML, CSS ve JavaScript yapısını barındıran, arayüzün bağımsız ve tekrar kullanılabilir parçasıdır. Bir kez oluşturulup projenin farklı yerlerinde yeniden kullanılabilir.",
+    "ornek": "Site genelinde hem ürün listesinde hem de arama sonuçlarında kullanılan kart yapısı."
+  },
+  {
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin tarayıcıda JavaScript ile oluşturulmasıdır. Sunucu neredeyse boş bir HTML ve JavaScript dosyaları gönderir.",
+    "ornek": "Giriş yapılan bir yönetim panelinde tabloların JavaScript ile çizilmesi."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "HTML'in her istekte sunucuda üretilip tarayıcıya dolu olarak gönderilmesidir.",
+    "ornek": "Bir haber sitesinde güncel haberin içeriğinin hazır HTML olarak gelmesi."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların yayına almadan önce, derleme sırasında HTML olarak üretilmesidir.",
+    "ornek": "Bir blogdaki yazıların derlenip hazır HTML dosyaları olarak sunulması."
+  },
+  {
+    "id": 19,
+    "terim": "ISR",
+    "ingilizce": "Incremental Static Regeneration",
+    "hafta": 10,
+    "tanim": "Statik sayfaların tüm site yeniden derlenmeden, belirli aralıklarla yenilenmesidir.",
+    "ornek": "Bir ürün sayfasının 60 saniyede bir arka planda güncellenmesi."
+  },
+  {
+    "id": 20,
+    "terim": "Hidrasyon",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan hazır gelen HTML'e tarayıcıda JavaScript bağlanarak sayfanın etkileşimli hâle getirilmesidir.",
+    "ornek": "Ekranda görünen bir beğen düğmesinin JavaScript yüklenince çalışmaya başlaması."
+  },
+  {
+    "id": 21,
+    "terim": "Meta-framework",
+    "ingilizce": "Meta-framework",
+    "hafta": 10,
+    "tanim": "Bir arayüz kütüphanesinin üzerine yönlendirme ve sunucuda render gibi özellikler ekleyen çatıdır.",
+    "ornek": "React üzerine kurulu Next.js ve Vue üzerine kurulu Nuxt."
+  },
+  {
+    "id": 22,
+    "terim": "Node.js",
+    "ingilizce": "JavaScript Runtime",
+    "hafta": 11,
+    "tanim": "JavaScript kodunun tarayıcı dışında, örneğin sunucuda çalışmasını sağlayan ortamdır.",
+    "ornek": "node sunucu.js komutuyla bir web sunucusu başlatmak."
+  },
+  {
+    "id": 23,
+    "terim": "Backend çatısı",
+    "ingilizce": "Backend Framework",
+    "hafta": 11,
+    "tanim": "Sunucu tarafında yönlendirme ve istek işleme gibi ortak işleri kolaylaştıran hazır yapıdır.",
+    "ornek": "Express, Django, Spring Boot ve ASP.NET Core."
+  },
+  {
+    "id": 24,
+    "terim": "Ara katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek ile yanıt arasında çalışan, isteği denetleyen veya değiştiren fonksiyondur.",
+    "ornek": "Express'te her isteği konsola yazan bir günlük fonksiyonu."
+  },
+  {
+    "id": 25,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını koddaki nesnelerle eşleştirerek SQL yazma ihtiyacını azaltan yöntemdir.",
+    "ornek": "Prisma veya Entity Framework ile kayıtları nesne olarak okumak."
+  }
+]
