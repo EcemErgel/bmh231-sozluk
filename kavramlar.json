@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Veritabanı tablolarını koddaki nesnelerle eşleştirerek SQL yazma ihtiyacını azaltan yöntemdir.",
     "ornek": "Prisma veya Entity Framework ile kayıtları nesne olarak okumak."
+  },
+  {
+    "id": 26,
+    "terim": "Birincil anahtar",
+    "ingilizce": "Primary key",
+    "hafta": 12,
+    "tanim": "Veritabanındaki her kaydı benzersiz şekilde tanımlayan alandır. Aynı değer birden fazla kayıtta bulunamaz.",
+    "ornek": "Öğrenci tablosunda her öğrenciye verilen benzersiz öğrenci numarası birincil anahtardır."
+  },
+  {
+    "id": 27,
+    "terim": "SQL",
+    "ingilizce": "Structured Query Language",
+    "hafta": 12,
+    "tanim": "Veritabanı oluşturmak, verileri eklemek, silmek, güncellemek ve sorgulamak için kullanılan dildir.",
+    "ornek": "SELECT * FROM Ogrenciler; komutu, Ogrenciler tablosundaki tüm kayıtları listeler."
+  },
+  {
+    "id": 28,
+    "terim": "Props",
+    "ingilizce": "Props",
+    "hafta": 9,
+    "tanim": "React'te bir bileşene dışarıdan veri veya özellik göndermek için kullanılan yapılardır.",
+    "ornek": "Bir Başlık bileşenine props ile başlık metni gönderilerek farklı başlıklar gösterilebilir."
+  },
+  {
+    "id": 29,
+    "terim": "Media query",
+    "ingilizce": "Media query",
+    "hafta": 5,
+    "tanim": "Web sayfasının farklı ekran boyutlarına ve cihazlara uygun görünmesini sağlayan CSS özelliğidir.",
+    "ornek": "@media (max-width: 600px) { body { font-size: 14px; } } kodu, küçük ekranlarda yazı boyutunu değiştirir."
+  },
+  {
+    "id": 30,
+    "terim": "Olay dinleyicisi",
+    "ingilizce": "Event listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama veya klavyeye basma gibi işlemlerini algılayan JavaScript yapısıdır.",
+    "ornek": "button.addEventListener('click', function() { alert('Merhaba'); }); kodu, butona tıklandığında mesaj gösterir."
   }
 ]
