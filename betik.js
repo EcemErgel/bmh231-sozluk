@@ -42,8 +42,9 @@ async function kavramlariYukle() {
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
     kartlariCiz(kavramlar);
+    document.getElementById("durum").textContent = kavramlar.length + " kavram gösteriliyor";
   } catch (hata) {
-    console.log(hata);
+   document.getElementById("durum").textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
   }
 }
 
