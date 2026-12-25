@@ -93,5 +93,14 @@ for (const dugme of haftaDugmeleri) {
 }
 
 document.getElementById("arama").addEventListener("input", filtreUygula);
-
+// Tema düğmesi
+const temaDugmesi = document.getElementById("temaDugmesi");
+temaDugmesi.addEventListener("click", function () {
+  document.body.classList.toggle("koyu");
+  if (document.body.classList.contains("koyu")) {
+    temaDugmesi.textContent = "Açık tema";
+  } else {
+    temaDugmesi.textContent = "Koyu tema";
+  }
+});
 kavramlariYukle();

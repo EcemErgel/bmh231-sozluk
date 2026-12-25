@@ -164,3 +164,25 @@ button.secili {
   background: #1e3a5f;
   color: white;
 }
+body.koyu {
+  background: #121212;
+  color: #eeeeee;
+}
+body.koyu .kart {
+  background: #1e1e1e;
+  color: #eeeeee;
+}
+body.koyu .kart h2 {
+  color: #9ecbff;
+}
+body.koyu .ornek {
+  background: #2a2a2a;
+}
+body.koyu button {
+  background: #2a2a2a;
+  color: #eeeeee;
+}
+body.koyu button.secili {
+  background: #9ecbff;
+  color: #121212;
+}
