@@ -36,16 +36,36 @@ function kartlariCiz(liste) {
   }
 }
 
+function filtreUygula() {
+  const metin = document.getElementById("arama").value.toLocaleLowerCase("tr");
+
+  const sonuc = kavramlar.filter(function (k) {
+    const terim = k.terim.toLocaleLowerCase("tr");
+    const tanim = k.tanim.toLocaleLowerCase("tr");
+    return terim.includes(metin) || tanim.includes(metin);
+  });
+
+  kartlariCiz(sonuc);
+
+  const durum = document.getElementById("durum");
+  if (sonuc.length === 0) {
+    durum.textContent = "Aramanıza uygun kavram yok.";
+  } else {
+    durum.textContent = sonuc.length + " kavram gösteriliyor";
+  }
+}
+
 async function kavramlariYukle() {
   try {
     const yanit = await fetch("kavramlar.json");
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
-    kartlariCiz(kavramlar);
-    document.getElementById("durum").textContent = kavramlar.length + " kavram gösteriliyor";
+    filtreUygula();
   } catch (hata) {
-   document.getElementById("durum").textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
+    document.getElementById("durum").textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
   }
 }
+
+document.getElementById("arama").addEventListener("input", filtreUygula);
 
 kavramlariYukle();
