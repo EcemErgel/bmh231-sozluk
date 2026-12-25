@@ -1,4 +1,5 @@
 let kavramlar = [];
+let seciliHafta = null; // null = Tümü
 
 function kartlariCiz(liste) {
   const kapsayici = document.getElementById("kartlar");
@@ -42,7 +43,9 @@ function filtreUygula() {
   const sonuc = kavramlar.filter(function (k) {
     const terim = k.terim.toLocaleLowerCase("tr");
     const tanim = k.tanim.toLocaleLowerCase("tr");
-    return terim.includes(metin) || tanim.includes(metin);
+    const aramaUygun = terim.includes(metin) || tanim.includes(metin);
+    const haftaUygun = seciliHafta === null || k.hafta === seciliHafta;
+    return aramaUygun && haftaUygun;
   });
 
   kartlariCiz(sonuc);
@@ -64,6 +67,29 @@ async function kavramlariYukle() {
   } catch (hata) {
     document.getElementById("durum").textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
   }
+}
+
+// Hafta düğmeleri
+const haftaDugmeleri = Array.from(document.querySelectorAll("button")).filter(function (d) {
+  return d.textContent === "Tümü" || d.textContent.startsWith("Hafta");
+});
+
+haftaDugmeleri[0].classList.add("secili"); // başta "Tümü" seçili
+
+for (const dugme of haftaDugmeleri) {
+  dugme.addEventListener("click", function () {
+    for (const d of haftaDugmeleri) {
+      d.classList.remove("secili");
+    }
+    dugme.classList.add("secili");
+
+    if (dugme.textContent === "Tümü") {
+      seciliHafta = null;
+    } else {
+      seciliHafta = Number(dugme.textContent.replace("Hafta ", ""));
+    }
+    filtreUygula();
+  });
 }
 
 document.getElementById("arama").addEventListener("input", filtreUygula);

@@ -160,3 +160,7 @@ footer {
     font-size: 1.5rem;
   }
 }
+button.secili {
+  background: #1e3a5f;
+  color: white;
+}
